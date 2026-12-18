@@ -24,7 +24,7 @@ location:    Cairo, Egypt 🇪🇬
 focus:       [ full-stack web, mobile apps, systems & theory of CS, cloud ]
 interests:   [ AI agents, LLM tooling, autonomous systems, developer tools ]
 philosophy:  "Clean architecture, readable code, and tools that feel good in the terminal."
-status:      🟢 open to collaborations, internships & interesting problems
+status:      Open to collaborations, internships & interesting problems
 ```
 
 ```console
